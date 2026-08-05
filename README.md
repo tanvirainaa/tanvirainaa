@@ -11,19 +11,19 @@
 
 ---
 
-## ⚡ About Me
+## About Me
 
 > *CS undergrad @ SRM IST '27 · Building full-stack, cloud-native, and Web3 systems · Currently working toward AWS Certified Developer (DVA-C02)*
 
-- 🔭 Currently building **WhistleChain** — a tamper-proof decentralized whistleblower platform on Ethereum
-- ☁️ Deep into **AWS serverless architecture** and cloud-native design patterns
-- 🤖 Passionate about applied **ML/AI** — from CNNs to LLM-powered apps
-- 🔗 Exploring **Web3** — smart contracts, IPFS, zero-knowledge patterns
-- 🧩 Active competitive programmer on **LeetCode** (C++ / DSA)
+-  Recently built **WhistleChain** — a tamper-proof decentralized whistleblower platform on Ethereum
+-  **AWS serverless architecture** and cloud-native design patterns
+-  Passionate about applied **ML/AI** — from CNNs to LLM-powered apps
+-  Exploring **Web3** — smart contracts, IPFS, zero-knowledge patterns
+-  Active competitive programmer on **LeetCode** (C++ / DSA)
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
@@ -51,7 +51,7 @@ Fully serverless AWS pipeline — Lambda, S3, DynamoDB, API Gateway, SNS — for
 <tr>
 <td width="50%">
 
-### 🤖 [S.A.R.A](https://github.com/tanvirainaa/S.A.R.A.)
+###  [S.A.R.A](https://github.com/tanvirainaa/S.A.R.A.)
 **AI Assistant for SRM (500+ users)**
 
 Full-stack AI chatbot powered by LLaMA-3.3 70B Turbo, cutting student query resolution time by ~60% with modular REST APIs and MySQL session management.
@@ -61,7 +61,7 @@ Full-stack AI chatbot powered by LLaMA-3.3 70B Turbo, cutting student query reso
 </td>
 <td width="50%">
 
-### 🧴 [Genesis](https://github.com/tanvirainaa/genesis-pro)
+###  [Genesis](https://github.com/tanvirainaa/genesis-pro)
 **AI Skin Wellness Web App**
 
 CNN-based skin condition classifier (85%+ accuracy) with a Flask inference microservice on AWS, dual-database architecture, and Firebase authentication.
@@ -74,7 +74,7 @@ CNN-based skin condition classifier (85%+ accuracy) with a Flask inference micro
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -123,7 +123,7 @@ CNN-based skin condition classifier (85%+ accuracy) with a Flask inference micro
 
 ---
 
-## 🏅 Certifications
+##  Certifications
 
 | Certification | Issuer | Status |
 |---|---|---|
@@ -132,16 +132,16 @@ CNN-based skin condition classifier (85%+ accuracy) with a Flask inference micro
 
 ---
 
-## 🎓 Education
+##  Education
 
 **B.Tech, Computer Science & Engineering** · SRM Institute of Science and Technology, Chennai
-`2023 – 2027` · CGPA: **7.9 / 10.0**
+
 
 ---
 
 <div align="center">
 
-*"Code is a craft. Ship things that last."*
+*"i love cats"*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" />
 
