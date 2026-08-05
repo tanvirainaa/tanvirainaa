@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Tanvi%20Raina&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Learn%20as$20I%20Build&descAlignY=58&descSize=18&descColor=a78bfa" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Tanvi%20Raina&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Learn%20as%20I%20Build&descAlignY=58&descSize=18&descColor=a78bfa" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Tanvi%20Raina-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanvi-raina-8b2212289/)
 [![GitHub](https://img.shields.io/badge/GitHub-tanvirainaa-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tanvirainaa)
