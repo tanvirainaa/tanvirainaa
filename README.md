@@ -29,7 +29,7 @@
 <tr>
 <td width="50%">
 
-### 🔐 [WhistleChain](https://github.com/tanvirainaa/whistlechain)
+### [WhistleChain](https://github.com/tanvirainaa/whistlechain)
 **Decentralized Whistleblower Platform**
 
 Tamper-proof reporting on Ethereum with AES-256-GCM client-side encryption, SHA-256 on-chain integrity, IPFS-backed evidence storage, and role-based MetaMask auth.
@@ -39,7 +39,7 @@ Tamper-proof reporting on Ethereum with AES-256-GCM client-side encryption, SHA-
 </td>
 <td width="50%">
 
-### 🏥 [Medilens](https://github.com/tanvirainaa/medilens-aws-project)
+### [Medilens](https://github.com/tanvirainaa/medilens-aws-project)
 **Serverless Medical Report Analyzer**
 
 Fully serverless AWS pipeline — Lambda, S3, DynamoDB, API Gateway, SNS — for NLP-based PDF report analysis at near-zero infrastructure cost.
