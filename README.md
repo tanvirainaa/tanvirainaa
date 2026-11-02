@@ -1,132 +1,155 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Tanvi%20Raina&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Learning%20as%20I%20Build&descAlignY=58&descSize=18&descColor=a78bfa" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd1e8,50:f9a8d4,100:ec4899&height=200&section=header&text=Tanvi%20Raina&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26%20Cloud%20Engineer&descAlignY=58&descSize=20&descColor=ffffff" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tanvi%20Raina-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanvi-raina-8b2212289/)
-[![GitHub](https://img.shields.io/badge/GitHub-tanvirainaa-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tanvirainaa)
-[![LeetCode](https://img.shields.io/badge/LeetCode-tanvirainaa-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/tanvirainaa/)
-[![SAP Certified](https://img.shields.io/badge/SAP%20Certified-Data%20Analyst-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)](https://www.credly.com/badges/a4b9ff71-a9ca-438a-a4b7-19198702dec4/public_url)
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=EC4899&center=true&vCenter=true&width=640&lines=Building+secure+REST+APIs+%F0%9F%8C%B8;Designing+serverless+systems+on+AWS+%E2%98%81%EF%B8%8F;PostgreSQL+%C2%B7+Redis+%C2%B7+Docker+%C2%B7+Node.js;Learning+as+I+build+%F0%9F%92%97" alt="Typing SVG" />
+</a>
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tanvi%20Raina-ec4899?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanvi-raina-8b2212289/)
+[![GitHub](https://img.shields.io/badge/GitHub-tanvirainaa-f472b6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tanvirainaa)
+[![LeetCode](https://img.shields.io/badge/LeetCode-tanvirainaa-db2777?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/tanvirainaa/)
+[![Email](https://img.shields.io/badge/Email-tanviraina3015@gmail.com-f9a8d4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanviraina3015@gmail.com)
 
 </div>
 
 ---
 
-## About Me
+## ✨ About Me
 
-> *CS undergrad @ SRM IST '27 · Building full-stack, cloud-native, and Web3 systems · Currently working toward AWS Certified Developer (DVA-C02)*
+> Final-year CS undergrad at **SRM IST** (2027) building backend services and cloud-native systems, with a soft spot for clean APIs, solid tests, and well-scoped IAM roles. 🌷
 
--  Recently built **WhistleChain** — a tamper-proof decentralized whistleblower platform on Ethereum
--  **AWS serverless architecture** and cloud-native design patterns
--  Passionate about applied **ML/AI** — from CNNs to LLM-powered apps
--  Exploring **Web3** — smart contracts, IPFS, zero-knowledge patterns
--  Active competitive programmer on **LeetCode** (C++ / DSA)
+- 🌸 Designing **multi-tenant REST APIs** with JWT auth, RBAC, Redis caching, and rate limiting
+- ☁️ Building **serverless pipelines on AWS** (Lambda, S3, DynamoDB, API Gateway, SNS) with least-privilege IAM
+- 🧪 Writing **tested, documented, containerized** services (Jest, Supertest, OpenAPI, Docker)
+- 📄 Research intern at **CLAWS (Indian Army)**, with a paper on **WhistleChain accepted at ICOSICS**
+- 🎯 Working toward **AWS Certified Developer – Associate (DVA-C02)** and sharpening DSA on LeetCode
+- 🐱 Fueled by cats and curiosity
 
 ---
 
-## Featured Projects
+## 🌷 Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### [WhistleChain](https://github.com/tanvirainaa/whistlechain)
-**Decentralized Whistleblower Platform**
+### 🔐 [IAM-Style SaaS Backend](https://github.com/tanvirainaa/YOUR-IAM-REPO)
+**Multi-tenant auth & RBAC platform**
 
-Tamper-proof reporting on Ethereum with AES-256-GCM client-side encryption, SHA-256 on-chain integrity, IPFS-backed evidence storage, and role-based MetaMask auth.
+Data-driven RBAC on PostgreSQL, short-lived JWTs with Redis-backed refresh tokens (revocable sessions), cross-instance rate limiting, and 15 Jest/Supertest tests at 74%+ coverage.
 
-`Solidity` `Hardhat` `Ethers.js` `IPFS` `React` `Web Crypto API`
+`Node.js` `TypeScript` `PostgreSQL` `Redis` `Docker` `OpenAPI`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### [Medilens](https://github.com/tanvirainaa/medilens-aws-project)
-**Serverless Medical Report Analyzer**
+### 🚀 [HireUp](https://github.com/tanvirainaa/YOUR-HIREUP-REPO)
+**AI-powered career intelligence platform**
 
-Fully serverless AWS pipeline — Lambda, S3, DynamoDB, API Gateway, SNS — for NLP-based PDF report analysis at near-zero infrastructure cost.
+Full-stack ATS resume analyzer with a Node.js REST API, JWT and Google OAuth, an OpenAI scoring pipeline (under 5 s in testing), and validated uploads to AWS S3. Built with a team of 3.
 
-`AWS Lambda` `S3` `DynamoDB` `NLTK` `Python` `IAM`
+`Next.js` `TypeScript` `Node.js` `PostgreSQL` `OpenAI API` `AWS S3`
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-###  [S.A.R.A](https://github.com/tanvirainaa/S.A.R.A.)
-**AI Assistant for SRM (500+ users)**
+### ☁️ [Medilens](https://github.com/tanvirainaa/medilens-aws-project)
+**Serverless medical report analyzer**
 
-Full-stack AI chatbot powered by LLaMA-3.3 70B Turbo, cutting student query resolution time by ~60% with modular REST APIs and MySQL session management.
+Fully serverless AWS pipeline that ingests PDF reports into DynamoDB behind API Gateway, with least-privilege IAM per Lambda and SNS notifications, all within the AWS Free Tier.
 
-`Flask` `Together AI` `LLaMA-3.3` `MySQL` `Python`
+`AWS Lambda` `S3` `DynamoDB` `API Gateway` `SNS` `Python`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-###  [Genesis](https://github.com/tanvirainaa/genesis-pro)
-**AI Skin Wellness Web App**
+### ⛓️ [WhistleChain](https://github.com/tanvirainaa/whistlechain)
+**Decentralized whistleblower platform**
 
-CNN-based skin condition classifier (85%+ accuracy) with a Flask inference microservice on AWS, dual-database architecture, and Firebase authentication.
+Evidence encrypted in the browser with AES-256-GCM, stored on IPFS, with SHA-256 integrity hashes on-chain. Paper accepted at **ICOSICS**.
 
-`TensorFlow` `PyTorch` `OpenCV` `React Native` `Flask` `AWS`
+`Solidity` `Hardhat` `Ethers.js` `IPFS` `React` `Web Crypto API`
 
 </td>
 </tr>
 </table>
 
----
-
-##  Tech Stack
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-
-### Web3
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![Hardhat](https://img.shields.io/badge/Hardhat-F7C948?style=flat-square&logo=hardhat&logoColor=black)
-![Ethers.js](https://img.shields.io/badge/Ethers.js-2535A0?style=flat-square)
-![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=flat-square&logo=ipfs&logoColor=white)
-![MetaMask](https://img.shields.io/badge/MetaMask-E2761B?style=flat-square&logo=metamask&logoColor=white)
-
-### Databases & Tools
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+💡 **Also built:** [S.A.R.A.](https://github.com/tanvirainaa/S.A.R.A.), an LLaMA-3.3 campus chatbot that cut query resolution time by ~60% · [Genesis](https://github.com/tanvirainaa/genesis-pro), a CNN-based skin wellness app
 
 ---
 
-##  Certifications
+## 🛠️ Tech Stack
 
-| Certification | Issuer | Status |
+**Languages**<br/>
+![Python](https://img.shields.io/badge/Python-ec4899?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-f472b6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-db2777?style=flat-square&logo=javascript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-ec4899?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-f472b6?style=flat-square&logo=postgresql&logoColor=white)
+
+**Backend & APIs**<br/>
+![Node.js](https://img.shields.io/badge/Node.js-ec4899?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-f472b6?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-db2777?style=flat-square&logo=flask&logoColor=white)
+![REST](https://img.shields.io/badge/REST-ec4899?style=flat-square)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-f472b6?style=flat-square&logo=swagger&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-db2777?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-ec4899?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-f472b6?style=flat-square&logo=react&logoColor=white)
+
+**Databases**<br/>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-ec4899?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-f472b6?style=flat-square&logo=redis&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-db2777?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-ec4899?style=flat-square&logo=mongodb&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-f472b6?style=flat-square&logo=amazondynamodb&logoColor=white)
+
+**Cloud & DevOps**<br/>
+![AWS](https://img.shields.io/badge/AWS-ec4899?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-f472b6?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-db2777?style=flat-square&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-ec4899?style=flat-square&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-f472b6?style=flat-square&logo=jenkins&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-db2777?style=flat-square&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-ec4899?style=flat-square&logo=git&logoColor=white)
+
+**Testing & Tools**<br/>
+![Jest](https://img.shields.io/badge/Jest-ec4899?style=flat-square&logo=jest&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-f472b6?style=flat-square&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-db2777?style=flat-square&logo=figma&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=tanvirainaa&show_icons=true&hide_border=true&title_color=ec4899&icon_color=f472b6&text_color=9ca3af&bg_color=00000000" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanvirainaa&layout=compact&hide_border=true&title_color=ec4899&text_color=9ca3af&bg_color=00000000" />
+
+</div>
+
+---
+
+## 🎓 Certifications & Education
+
+| | | |
 |---|---|---|
-| [Data Analyst — SAP Analytics Cloud (C_SAC_2601)](https://www.credly.com/badges/a4b9ff71-a9ca-438a-a4b7-19198702dec4/public_url) | SAP | Active (Apr 2026 – Apr 2027) |
-| AWS Certified Developer — Associate (DVA-C02) | Amazon Web Services | 🔄 In Progress |
-
----
-
-##  Education
-
-**B.Tech, Computer Science & Engineering** · SRM Institute of Science and Technology, Chennai
-
+| 🎖️ [SAP Certified Data Analyst: SAP Analytics Cloud (C_SAC_2601)](https://www.credly.com/badges/a4b9ff71-a9ca-438a-a4b7-19198702dec4/public_url) | SAP | Active (Apr 2026 – Apr 2027) |
+| ☁️ AWS Certified Developer – Associate (DVA-C02) | Amazon Web Services | 🔄 In progress |
+| 🎓 B.Tech, Computer Science & Engineering | SRM Institute of Science and Technology | 2023 – 2027 · CGPA 8.1/10 |
 
 ---
 
 <div align="center">
 
-*"i love cats"*
+*"i love cats"* 🐱💗
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd1e8,50:f9a8d4,100:ec4899&height=100&section=footer" />
 
 </div>
